@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automata Post - Automação Multi-Contas de Vídeos</title>
+    <meta name="description" content="Automatize a postagem de vídeos Shorts, Reels e TikToks em múltiplos canais de forma segura, direta e local.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome para ícones elegantes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS Customizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fundo dinâmico com gradiente e blur (glassmorphism feeling) -->
+    <div class="bg-glow"></div>
+    
+    <header class="navbar">
+        <div class="container navbar-container">
+            <a href="#" class="logo" id="nav-logo">
+                <i class="fa-solid fa-robot logo-icon"></i>
+                <span>Automata<span class="highlight">Post</span></span>
+            </a>
+            <nav class="nav-links">
+                <button class="nav-tab active" data-target="home" id="tab-home">Início</button>
+                <button class="nav-tab" data-target="terms" id="tab-terms">Termos de Uso</button>
+                <button class="nav-tab" data-target="privacy" id="tab-privacy">Política de Privacidade</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- SEÇÃO: INÍCIO (LANDING) -->
+        <section id="section-home" class="content-section active">
+            <div class="hero">
+                <span class="badge">Automação 100% Local & Segura</span>
+                <h1 class="hero-title">Automatize suas postagens em <span class="gradient-text">múltiplas redes</span> com um clique</h1>
+                <p class="hero-subtitle">Suba seus vídeos Shorts, Reels e TikToks para várias contas de forma simultânea e agendada, respeitando limites e com notificações em tempo real direto no seu Discord.</p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary" onclick="switchTab('privacy')" id="btn-hero-privacy">
+                        <i class="fa-solid fa-user-shield"></i> Ver Privacidade
+                    </button>
+                    <button class="btn btn-secondary" onclick="switchTab('terms')" id="btn-hero-terms">
+                        <i class="fa-solid fa-file-contract"></i> Termos de Uso
+                    </button>
+                </div>
+            </div>
+
+            <!-- Grid de Recursos -->
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-share-nodes"></i></div>
+                    <h3>Multi-Contas Simultâneo</h3>
+                    <p>Poste em 3 ou mais contas de plataformas distintas (TikTok, YouTube Shorts e Instagram Reels) ao mesmo tempo.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-lock"></i></div>
+                    <h3>Segurança Total (Sem Nuvem)</h3>
+                    <p>Seus tokens de acesso e arquivos permanecem guardados localmente na sua máquina, garantindo privacidade absoluta.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-clock"></i></div>
+                    <h3>Intervalos Inteligentes</h3>
+                    <p>Intervalo dinâmico e aleatório entre postagens (de 20 a 45 min) para simular comportamento humano e evitar bloqueios.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-brands fa-discord"></i></div>
+                    <h3>Notificações no Discord</h3>
+                    <p>Receba cartões de status elegantes sobre o sucesso ou falhas de cada upload diretamente no canal do seu servidor.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: TERMOS DE USO -->
+        <section id="section-terms" class="content-section">
+            <div class="doc-header">
+                <div class="doc-icon"><i class="fa-solid fa-file-contract"></i></div>
+                <h2>Termos de Serviço</h2>
+                <p>Última atualização: 18 de Junho de 2026</p>
+            </div>
+            
+            <div class="doc-content">
+                <h3>1. Aceitação dos Termos</h3>
+                <p>Ao utilizar o software <strong>Automata Post</strong>, você concorda em cumprir estes Termos de Serviço, todas as leis locais aplicáveis e os termos de serviço das plataformas integradas (TikTok, YouTube/Google e Instagram/Meta).</p>
+
+                <h3>2. Licença e Uso</h3>
+                <p>O Automata Post é uma ferramenta de uso pessoal e empresarial voltada para a automação e publicação de conteúdos em redes sociais de propriedade do próprio usuário ou das quais ele possua direitos explícitos de publicação.</p>
+                <ul>
+                    <li>É estritamente proibido o uso da ferramenta para envio de spam, conteúdo ofensivo, violento, que infrinja direitos autorais, ou que viole as diretrizes de comunidade de cada rede social correspondente.</li>
+                    <li>Você reconhece que a ferramenta realiza a comunicação por meio de chamadas de API oficiais e que os limites de cota aplicados por cada rede social devem ser respeitados.</li>
+                </ul>
+
+                <h3>3. Limitação de Responsabilidade</h3>
+                <p>O software é disponibilizado "no estado em que se encontra", sem garantias explícitas ou implícitas de qualquer natureza. Em nenhuma circunstância o Automata Post ou seus desenvolvedores serão responsáveis por quaisquer danos decorrentes do uso ou da incapacidade de uso do software, incluindo, sem limitação, perda de dados, suspensão ou banimento de contas em redes sociais causados por violação de políticas de comportamento das plataformas ou spam.</p>
+
+                <h3>4. Alterações nos Termos</h3>
+                <p>Reservamo-nos o direito de revisar estes termos de serviço a qualquer momento, sem aviso prévio. Ao continuar a usar o software, você concorda em estar vinculado à versão mais recente destes Termos de Serviço.</p>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: POLÍTICA DE PRIVACIDADE -->
+        <section id="section-privacy" class="content-section">
+            <div class="doc-header">
+                <div class="doc-icon"><i class="fa-solid fa-user-shield"></i></div>
+                <h2>Política de Privacidade</h2>
+                <p>Última atualização: 18 de Junho de 2026</p>
+            </div>
+
+            <div class="doc-content">
+                <h3>1. Arquitetura Local e Segurança</h3>
+                <p>A privacidade dos seus dados é a nossa maior prioridade. O <strong>Automata Post</strong> foi arquitetado com base no modelo <strong>Client-Side Local (Offline First)</strong>. Isso significa que:</p>
+                <div class="alert-box">
+                    <i class="fa-solid fa-circle-info alert-icon"></i>
+                    <div>
+                        <strong>Nenhum dado é coletado ou enviado a servidores externos proprietários do Automata Post.</strong> Todos os dados sensíveis, incluindo chaves de API, segredos de aplicativos, tokens de acesso OAuth e arquivos de mídia permanecem armazenados localmente e com segurança no computador do usuário.
+                    </div>
+                </div>
+
+                <h3>2. Coleta e Uso de Informações</h3>
+                <p>Para o funcionamento correto das automações, as seguintes informações são manipuladas localmente na sua máquina:</p>
+                <ul>
+                    <li><strong>Credenciais de API e Tokens de Acesso:</strong> Utilizados exclusivamente para autenticar o robô junto às APIs oficiais do TikTok Developer Portal, Google Cloud Console (YouTube Data API v3) e Meta Developers (Instagram Graph API).</li>
+                    <li><strong>Arquivos de Mídia (Vídeos):</strong> Os vídeos adicionados à fila de postagem são lidos do seu disco rígido local e transmitidos diretamente para os servidores oficiais das redes sociais escolhidas.</li>
+                    <li><strong>Configurações do Discord:</strong> A URL do webhook do Discord fornecida por você é utilizada apenas para transmitir relatórios de postagem para o canal de sua escolha.</li>
+                </ul>
+
+                <h3>3. Compartilhamento de Dados</h3>
+                <p>O Automata Post realiza a transferência segura de dados (mídia e metadados como títulos e nichos) única e exclusivamente com as APIs das respectivas plataformas de destino selecionadas por você (TikTok, YouTube e Instagram). Essa transferência é protegida por protocolos criptografados (HTTPS/SSL).</p>
+
+                <h3>4. Controle do Usuário e Revogação</h3>
+                <p>Você tem controle total sobre suas credenciais e conexões:</p>
+                <ul>
+                    <li>Você pode apagar todas as credenciais e tokens salvos a qualquer momento deletando o arquivo local <code>.env</code> ou a pasta temporária de credenciais do seu computador.</li>
+                    <li>O acesso do aplicativo às suas contas de redes sociais pode ser revogado a qualquer momento acessando os painéis de segurança e aplicativos autorizados de cada plataforma (configurações de conta do Google, TikTok e Facebook).</li>
+                </ul>
+
+                <h3>5. Contato e Dúvidas</h3>
+                <p>Caso tenha qualquer dúvida referente a esta política ou ao tratamento local dos dados pelo Automata Post, você pode analisar diretamente o código-fonte executado no seu ambiente local.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Automata Post. Todos os direitos reservados. Software executado localmente.</p>
+            <div class="footer-links">
+                <a href="#" onclick="switchTab('terms')" id="footer-link-terms">Termos de Uso</a>
+                <span>&bull;</span>
+                <a href="#" onclick="switchTab('privacy')" id="footer-link-privacy">Política de Privacidade</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts do Site -->
+    <script src="script.js"></script>
+</body>
+</html>
